@@ -8,6 +8,6 @@ class GreetingControllerTest {
     @Test
     void returnsGreeting() {
         GreetingController controller = new GreetingController();
-        assertEquals("Hello from GitOps Lab 3!", controller.greeting());
+        assertEquals("Hello from GitOps Lab 3 - Version 2!", controller.greeting());
     }
 }

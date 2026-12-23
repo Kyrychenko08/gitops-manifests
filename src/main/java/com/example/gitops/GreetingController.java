@@ -7,6 +7,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class GreetingController {
     @GetMapping("/")
     public String greeting() {
-        return "Hello from GitOps Lab 3!";
+        return "Hello from GitOps Lab 3 - Version 2!";
     }
 }
