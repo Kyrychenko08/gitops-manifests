@@ -31,7 +31,7 @@ jobs:
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         run: |
-          mvn -B sonar:sonar \
+          mvn -B org.sonarsource.scanner.maven:sonar-maven-plugin:sonar \
             -Dsonar.projectKey=Kyrychenko08_gitops-manifests \
             -Dsonar.organization=kyrychenko08 \
             -Dsonar.host.url=https://sonarcloud.io \
